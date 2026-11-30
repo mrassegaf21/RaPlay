@@ -1,0 +1,19 @@
+# Dependencies & build output
+node_modules
+dist
+dist-ssr
+
+# Environment variables & secret files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Editor & OS cache
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+*.local
